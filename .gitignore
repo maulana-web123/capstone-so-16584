@@ -1,0 +1,15 @@
+# Kredensial, kunci privat, & dump database
+*.key
+*.pem
+id_ed25519*
+.ssh/
+.my.cnf
+debian-db.php
+.htpasswd
+sasl_passwd*
+*.sql
+*.sql.gz
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
